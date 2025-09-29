@@ -1,0 +1,45 @@
+Time Scrum do Projeto: Grava Nóis MVP
+
+Para a construção do Mínimo Produto Viável (MVP), foi montada uma equipe enxuta e multifuncional de 4 membros, focada em entregar um incremento de produto funcional com qualidade e agilidade.
+
+Product Owner (1 pessoa)
+
+    Responsabilidades: É a voz do cliente e dos stakeholders dentro do time. É responsável por definir a visão do produto, gerenciar e priorizar o Product Backlog para maximizar o valor entregue a cada Sprint. Faz a ponte entre as necessidades de negócio (da "Carla, a Dona da Arena") e de usuário (do "Beto, o Atleta") e o time de desenvolvimento.
+
+Scrum Master (1 pessoa - papel acumulado)
+
+    Responsabilidades: Atua como o facilitador do processo Scrum. Garante que o time siga os rituais (planning, daily, review, retro), remove impedimentos que possam bloquear o progresso dos desenvolvedores e protege o time de interrupções externas. Para manter a equipe enxuta, este papel é acumulado por um dos desenvolvedores.
+
+Desenvolvedores (3 pessoas)
+
+Este é o grupo responsável por transformar os itens do backlog em um incremento de produto funcional. A equipe possui as seguintes especialidades e habilidades:
+
+    Dev 1 - Especialista Backend & Vídeo:
+
+        Habilidades Principais:
+
+            Python Avançado: Desenvolve o núcleo da aplicação (main.py, video_core.py).
+
+            Processamento de Vídeo (FFmpeg): Tem profundo conhecimento dos comandos do FFmpeg para segmentação, concatenação e manipulação de vídeo.
+
+            Arquitetura de Software: Define a estrutura do código, garantindo que seja manutenível e testável.
+
+    Dev 2 - Especialista em Sistemas Embarcados & Hardware (acumula o papel de Scrum Master):
+
+        Habilidades Principais:
+
+            Linux e Raspberry Pi: Confortável no ambiente Linux, gerenciando o sistema operacional do dispositivo.
+
+            Hardware e GPIO: Responsável por toda a parte física do projeto, incluindo a conexão e a programação do botão físico usando pigpio.
+
+            Docker e DevOps: Cria e mantém o Dockerfile e o docker-compose.yml, garantindo que a aplicação seja executada de forma confiável no dispositivo.
+
+    Dev 3 - Desenvolvedor Generalista & UX:
+
+        Habilidades Principais:
+
+            Python Intermediário: Auxilia o Dev 1 no desenvolvimento do backend e na criação de scripts.
+
+            Front-End Básico (HTML/Python): Desenvolve o servidor web local simples que lista os vídeos e garante que a experiência de acesso do usuário ("Beto") seja funcional.
+
+            Testes e Qualidade: Focado em testar o fluxo ponta-a-ponta, simulando a jornada do usuário e garantindo que o produto final atenda aos critérios de aceitação.
